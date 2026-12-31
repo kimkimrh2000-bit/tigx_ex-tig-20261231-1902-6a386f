@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "6a386fec-7e9f-4fa0-ade1-1e264d2924d3",
+  "repository": "kimkimrh2000-bit/tigx_ex-tig-20261231-1902-6a386f",
+  "sourceCommit": "c231572892bbfe59d12ab89f15304710e3de9ca4",
+  "request": {
+    "title": "Create one coding algorithm problem for the worker to solve",
+    "requestCategory": "docs",
+    "scope": "Project folder tigx_ex is a git repository on branch main at commit c231572 (\"Initialize project for Tokenisgold\"). It has no tracked source files, no README, no package or build files, and no existing problems to match. The only content is git metadata under .git/.\n\nThe requester asked for: \"make coding algorithm problem to solve\". Assumption: this means writing one self-contained algorithm problem statement that a worker can solve in code. The requester did not name a topic, language, or difficulty, so choose them and state the choices in the result.\n\nExpected end state: one new Markdown file at the project root, named problem.md (Assumption: no naming or location was specified, and the root is the only existing location). It contains one algorithm problem written in English with these parts:\n- A title and a short story-free problem statement that defines the task precisely.\n- Input format and output format.\n- Constraints on input sizes and values, stated so that a correct solution has a clear time target.\n- At least two sample inputs, each with its expected output, and a short explanation of the first sample.\n- Optionally, one edge-case sample. Assumption: a single problem is enough; do not create several problems.\n\nChoose a topic that a solver can implement in under about an hour in a common language, such as arrays, strings, hashing, or graphs. Do not include a solution, reference code, or hints beyond the statement.\n\nDo not modify, create, or delete any file other than problem.md. Do not commit or stage changes.",
+    "acceptanceChecks": [
+      "problem.md exists at the project root and is the only new or changed file (git status shows only that file as untracked).",
+      "problem.md contains a title, a problem statement, input format, output format, constraints, at least two sample cases with expected outputs, and an explanation of the first sample.",
+      "Each sample output in problem.md is correct for its sample input when checked by hand against the statement.",
+      "The constraints in problem.md state explicit size or value limits for every input variable.",
+      "problem.md contains no solution code, reference implementation, or hint beyond the statement."
+    ],
+    "aiRequirement": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "source": "declared"
+    },
+    "rewardTig": "0",
+    "rewardMultiplier": "1.25",
+    "executionDeadlineAt": "2027-01-01T19:02:13.782Z",
+    "originalRequest": "Project folder tigx_ex is a git repository on branch main at commit c231572 (\"Initialize project for Tokenisgold\"). It has no tracked source files, no README, no package or build files, and no existing problems to match. The only content is git metadata under .git/.\n\nThe requester asked for: \"make coding algorithm problem to solve\". Assumption: this means writing one self-contained algorithm problem statement that a worker can solve in code. The requester did not name a topic, language, or difficulty, so choose them and state the choices in the result.\n\nExpected end state: one new Markdown file at the project root, named problem.md (Assumption: no naming or location was specified, and the root is the only existing location). It contains one algorithm problem written in English with these parts:\n- A title and a short story-free problem statement that defines the task precisely.\n- Input format and output format.\n- Constraints on input sizes and values, stated so that a correct solution has a clear time target.\n- At least two sample inputs, each with its expected output, and a short explanation of the first sample.\n- Optionally, one edge-case sample. Assumption: a single problem is enough; do not create several problems.\n\nChoose a topic that a solver can implement in under about an hour in a common language, such as arrays, strings, hashing, or graphs. Do not include a solution, reference code, or hints beyond the statement.\n\nDo not modify, create, or delete any file other than problem.md. Do not commit or stage changes.",
+    "context": "Project folder: tigx_ex. Git: branch main at c231572; 0 changed and 0 new file(s) not yet committed. Tracked files: none.",
+    "completedWork": "Recent commits: \"Initialize project for Tokenisgold\".",
+    "constraints": [
+      "Create only problem.md at the project root; leave all other files, including the .git directory, unchanged.",
+      "Do not add a solution, reference implementation, or test harness to the repository.",
+      "Do not run installs, builds, or network commands while doing the work.",
+      "Write the problem in English, even if the requester's wording is in another language."
+    ],
+    "setupSteps": [
+      "No install step was found. The project has no README, package file, or build file, so no setup command is known. Confirm with the requester whether any language or runtime is needed to check the work."
+    ],
+    "testSteps": [
+      "Open problem.md and confirm each section listed in the acceptance checks is present.",
+      "Check each sample output by hand against its input and the stated output format.",
+      "Run git status in the project folder and confirm problem.md is the only untracked file."
+    ]
+  },
+  "layout": "tree"
+}
